@@ -1,0 +1,650 @@
+{
+  "schemaVersion": 1,
+  "defaultCity": "strasbourg",
+  "cities": [
+    {
+      "id": "strasbourg",
+      "aliases": [
+        "STRASBOURG"
+      ],
+      "nameFrench": "Strasbourg",
+      "nameArabic": "ستراسبورغ",
+      "country": "France",
+      "countryCode": "FR",
+      "timeZone": "Europe/Paris",
+      "latitude": 48.57308,
+      "longitude": 7.73712,
+      "elevation": 147.0,
+      "holidayRegion": "alsace-moselle",
+      "jumuaa": {
+        "winter": "13:00",
+        "summer": "13:30"
+      }
+    },
+    {
+      "id": "bordeaux",
+      "aliases": [
+        "BORDEAUX"
+      ],
+      "nameFrench": "Bordeaux",
+      "nameArabic": "بوردو",
+      "country": "France",
+      "countryCode": "FR",
+      "timeZone": "Europe/Paris",
+      "latitude": 44.8378,
+      "longitude": -0.594,
+      "elevation": 22.0,
+      "holidayRegion": null,
+      "jumuaa": null
+    },
+    {
+      "id": "caen",
+      "aliases": [
+        "CAEN"
+      ],
+      "nameFrench": "Caen",
+      "nameArabic": "كان",
+      "country": "France",
+      "countryCode": "FR",
+      "timeZone": "Europe/Paris",
+      "latitude": 49.1846,
+      "longitude": -0.3722,
+      "elevation": 29.0,
+      "holidayRegion": null,
+      "jumuaa": null
+    },
+    {
+      "id": "lille",
+      "aliases": [
+        "LILLE"
+      ],
+      "nameFrench": "Lille",
+      "nameArabic": "ليل",
+      "country": "France",
+      "countryCode": "FR",
+      "timeZone": "Europe/Paris",
+      "latitude": 50.65,
+      "longitude": 3.08,
+      "elevation": 23.0,
+      "holidayRegion": null,
+      "jumuaa": null
+    },
+    {
+      "id": "metz",
+      "aliases": [
+        "METZ"
+      ],
+      "nameFrench": "Metz",
+      "nameArabic": "ميتز",
+      "country": "France",
+      "countryCode": "FR",
+      "timeZone": "Europe/Paris",
+      "latitude": 49.1197,
+      "longitude": 6.1769,
+      "elevation": 178.0,
+      "holidayRegion": "alsace-moselle",
+      "jumuaa": null
+    },
+    {
+      "id": "montpellier",
+      "aliases": [
+        "MONTPELLIER"
+      ],
+      "nameFrench": "Montpellier",
+      "nameArabic": "مونبلييه",
+      "country": "France",
+      "countryCode": "FR",
+      "timeZone": "Europe/Paris",
+      "latitude": 43.6104,
+      "longitude": 3.87,
+      "elevation": 44.0,
+      "holidayRegion": null,
+      "jumuaa": null
+    },
+    {
+      "id": "mulhouse",
+      "aliases": [
+        "MULHOUSE"
+      ],
+      "nameFrench": "Mulhouse",
+      "nameArabic": "مولوز",
+      "country": "France",
+      "countryCode": "FR",
+      "timeZone": "Europe/Paris",
+      "latitude": 47.7504,
+      "longitude": 7.35,
+      "elevation": 240.0,
+      "holidayRegion": "alsace-moselle",
+      "jumuaa": null
+    },
+    {
+      "id": "paris",
+      "aliases": [
+        "PARIS"
+      ],
+      "nameFrench": "Paris",
+      "nameArabic": "باريس",
+      "country": "France",
+      "countryCode": "FR",
+      "timeZone": "Europe/Paris",
+      "latitude": 48.8566,
+      "longitude": 2.3522,
+      "elevation": 35.0,
+      "holidayRegion": null,
+      "jumuaa": null
+    },
+    {
+      "id": "reims",
+      "aliases": [
+        "REIMS"
+      ],
+      "nameFrench": "Reims",
+      "nameArabic": "ريمس",
+      "country": "France",
+      "countryCode": "FR",
+      "timeZone": "Europe/Paris",
+      "latitude": 49.2583,
+      "longitude": 4.0317,
+      "elevation": 83.0,
+      "holidayRegion": null,
+      "jumuaa": null
+    },
+    {
+      "id": "nantes",
+      "aliases": [
+        "NANTES"
+      ],
+      "nameFrench": "Nantes",
+      "nameArabic": "نانت",
+      "country": "France",
+      "countryCode": "FR",
+      "timeZone": "Europe/Paris",
+      "latitude": 47.2104,
+      "longitude": -1.59,
+      "elevation": 20.0,
+      "holidayRegion": null,
+      "jumuaa": null
+    },
+    {
+      "id": "lyon",
+      "aliases": [
+        "LYON",
+        "VILLEFRANCHE"
+      ],
+      "nameFrench": "Lyon",
+      "nameArabic": "ليون",
+      "country": "France",
+      "countryCode": "FR",
+      "timeZone": "Europe/Paris",
+      "latitude": 45.764,
+      "longitude": 4.8357,
+      "elevation": 173.0,
+      "holidayRegion": null,
+      "jumuaa": null
+    },
+    {
+      "id": "toulouse",
+      "aliases": [
+        "TOULOUSE"
+      ],
+      "nameFrench": "Toulouse",
+      "nameArabic": "تولوز",
+      "country": "France",
+      "countryCode": "FR",
+      "timeZone": "Europe/Paris",
+      "latitude": 43.6047,
+      "longitude": 1.4442,
+      "elevation": 146.0,
+      "holidayRegion": null,
+      "jumuaa": null
+    },
+    {
+      "id": "bruxelles",
+      "aliases": [
+        "BRUKSEL"
+      ],
+      "nameFrench": "Bruxelles",
+      "nameArabic": "بروكسل",
+      "country": "Belgique",
+      "countryCode": "BE",
+      "timeZone": "Europe/Brussels",
+      "latitude": 50.8505,
+      "longitude": 4.3488,
+      "elevation": 28.0,
+      "holidayRegion": null,
+      "jumuaa": null
+    },
+    {
+      "id": "liege",
+      "aliases": [
+        "LIEGE"
+      ],
+      "nameFrench": "Liège",
+      "nameArabic": "لييج",
+      "country": "Belgique",
+      "countryCode": "BE",
+      "timeZone": "Europe/Brussels",
+      "latitude": 50.6326,
+      "longitude": 5.5797,
+      "elevation": 65.0,
+      "holidayRegion": null,
+      "jumuaa": null
+    },
+    {
+      "id": "ettelbruck",
+      "aliases": [
+        "ETTELBRUCK"
+      ],
+      "nameFrench": "Ettelbruck",
+      "nameArabic": "إتلبروك",
+      "country": "Luxembourg",
+      "countryCode": "LU",
+      "timeZone": "Europe/Luxembourg",
+      "latitude": 49.8461,
+      "longitude": 6.0971,
+      "elevation": 202.0,
+      "holidayRegion": null,
+      "jumuaa": null
+    },
+    {
+      "id": "geneve",
+      "aliases": [
+        "CENEVRE"
+      ],
+      "nameFrench": "Genève",
+      "nameArabic": "جنيف",
+      "country": "Suisse",
+      "countryCode": "CH",
+      "timeZone": "Europe/Zurich",
+      "latitude": 46.2044,
+      "longitude": 6.1432,
+      "elevation": 375.0,
+      "holidayRegion": null,
+      "jumuaa": null
+    },
+    {
+      "id": "bern",
+      "aliases": [
+        "BERN"
+      ],
+      "nameFrench": "Berne",
+      "nameArabic": "برن",
+      "country": "Suisse",
+      "countryCode": "CH",
+      "timeZone": "Europe/Zurich",
+      "latitude": 46.9481,
+      "longitude": 7.4474,
+      "elevation": 549.0,
+      "holidayRegion": null,
+      "jumuaa": null
+    },
+    {
+      "id": "rotterdam",
+      "aliases": [
+        "ROTTERDAM"
+      ],
+      "nameFrench": "Rotterdam",
+      "nameArabic": "روتردام",
+      "country": "Pays-Bas",
+      "countryCode": "NL",
+      "timeZone": "Europe/Amsterdam",
+      "latitude": 51.9225,
+      "longitude": 4.4792,
+      "elevation": 9.0,
+      "holidayRegion": null,
+      "jumuaa": null
+    },
+    {
+      "id": "amsterdam",
+      "aliases": [
+        "AMSTERDAM"
+      ],
+      "nameFrench": "Amsterdam",
+      "nameArabic": "أمستردام",
+      "country": "Pays-Bas",
+      "countryCode": "NL",
+      "timeZone": "Europe/Amsterdam",
+      "latitude": 52.374,
+      "longitude": 4.8897,
+      "elevation": 13.0,
+      "holidayRegion": null,
+      "jumuaa": null
+    },
+    {
+      "id": "porto",
+      "aliases": [
+        "PORTO"
+      ],
+      "nameFrench": "Porto",
+      "nameArabic": "بورتو",
+      "country": "Portugal",
+      "countryCode": "PT",
+      "timeZone": "Europe/Lisbon",
+      "latitude": 41.1579,
+      "longitude": -8.6291,
+      "elevation": 104.0,
+      "holidayRegion": null,
+      "jumuaa": null
+    },
+    {
+      "id": "frankfurt",
+      "aliases": [
+        "FRANKFURT"
+      ],
+      "nameFrench": "Francfort",
+      "nameArabic": "فرانكفورت",
+      "country": "Allemagne",
+      "countryCode": "DE",
+      "timeZone": "Europe/Berlin",
+      "latitude": 50.1106,
+      "longitude": 8.6821,
+      "elevation": 112.0,
+      "holidayRegion": null,
+      "jumuaa": null
+    },
+    {
+      "id": "karlsruhe",
+      "aliases": [
+        "KARLSRUHE"
+      ],
+      "nameFrench": "Karlsruhe",
+      "nameArabic": "كارلسروه",
+      "country": "Allemagne",
+      "countryCode": "DE",
+      "timeZone": "Europe/Berlin",
+      "latitude": 49.0139,
+      "longitude": 8.4042,
+      "elevation": 118.0,
+      "holidayRegion": null,
+      "jumuaa": null
+    },
+    {
+      "id": "stuttgart",
+      "aliases": [
+        "STUTTGART"
+      ],
+      "nameFrench": "Stuttgart",
+      "nameArabic": "شتوتغارت",
+      "country": "Allemagne",
+      "countryCode": "DE",
+      "timeZone": "Europe/Berlin",
+      "latitude": 48.7823,
+      "longitude": 9.177,
+      "elevation": 252.0,
+      "holidayRegion": null,
+      "jumuaa": null
+    },
+    {
+      "id": "berlin",
+      "aliases": [
+        "BERLIN"
+      ],
+      "nameFrench": "Berlin",
+      "nameArabic": "برلين",
+      "country": "Allemagne",
+      "countryCode": "DE",
+      "timeZone": "Europe/Berlin",
+      "latitude": 52.52,
+      "longitude": 13.405,
+      "elevation": 34.0,
+      "holidayRegion": null,
+      "jumuaa": null
+    },
+    {
+      "id": "bonn",
+      "aliases": [
+        "BONN"
+      ],
+      "nameFrench": "Bonn",
+      "nameArabic": "بون",
+      "country": "Allemagne",
+      "countryCode": "DE",
+      "timeZone": "Europe/Berlin",
+      "latitude": 50.7374,
+      "longitude": 7.0982,
+      "elevation": 60.0,
+      "holidayRegion": null,
+      "jumuaa": null
+    },
+    {
+      "id": "offenburg",
+      "aliases": [
+        "OFFENBURG"
+      ],
+      "nameFrench": "Offenburg",
+      "nameArabic": "أوفنبورغ",
+      "country": "Allemagne",
+      "countryCode": "DE",
+      "timeZone": "Europe/Berlin",
+      "latitude": 48.4769,
+      "longitude": 7.9493,
+      "elevation": 158.0,
+      "holidayRegion": null,
+      "jumuaa": null
+    },
+    {
+      "id": "granada",
+      "aliases": [
+        "GRANADA"
+      ],
+      "nameFrench": "Grenade",
+      "nameArabic": "غرناطة",
+      "country": "Espagne",
+      "countryCode": "ES",
+      "timeZone": "Europe/Madrid",
+      "latitude": 37.1773,
+      "longitude": -3.5986,
+      "elevation": 738.0,
+      "holidayRegion": null,
+      "jumuaa": null
+    },
+    {
+      "id": "jaen",
+      "aliases": [
+        "JAEN"
+      ],
+      "nameFrench": "Jaén",
+      "nameArabic": "خاين",
+      "country": "Espagne",
+      "countryCode": "ES",
+      "timeZone": "Europe/Madrid",
+      "latitude": 37.7657,
+      "longitude": -3.7895,
+      "elevation": 537.0,
+      "holidayRegion": null,
+      "jumuaa": null
+    },
+    {
+      "id": "madrid",
+      "aliases": [
+        "MADRID"
+      ],
+      "nameFrench": "Madrid",
+      "nameArabic": "مدريد",
+      "country": "Espagne",
+      "countryCode": "ES",
+      "timeZone": "Europe/Madrid",
+      "latitude": 40.4168,
+      "longitude": -3.7038,
+      "elevation": 667.0,
+      "holidayRegion": null,
+      "jumuaa": null
+    },
+    {
+      "id": "malaga",
+      "aliases": [
+        "MALAGA"
+      ],
+      "nameFrench": "Málaga",
+      "nameArabic": "مالقة",
+      "country": "Espagne",
+      "countryCode": "ES",
+      "timeZone": "Europe/Madrid",
+      "latitude": 36.7213,
+      "longitude": -4.4214,
+      "elevation": 19.0,
+      "holidayRegion": null,
+      "jumuaa": null
+    },
+    {
+      "id": "almeria",
+      "aliases": [
+        "ALMERIA"
+      ],
+      "nameFrench": "Almería",
+      "nameArabic": "ألمرية",
+      "country": "Espagne",
+      "countryCode": "ES",
+      "timeZone": "Europe/Madrid",
+      "latitude": 36.834,
+      "longitude": -2.4637,
+      "elevation": 22.0,
+      "holidayRegion": null,
+      "jumuaa": null
+    },
+    {
+      "id": "barcelona",
+      "aliases": [
+        "BARCELONA"
+      ],
+      "nameFrench": "Barcelone",
+      "nameArabic": "برشلونة",
+      "country": "Espagne",
+      "countryCode": "ES",
+      "timeZone": "Europe/Madrid",
+      "latitude": 41.3851,
+      "longitude": 2.1734,
+      "elevation": 12.0,
+      "holidayRegion": null,
+      "jumuaa": null
+    },
+    {
+      "id": "valencia",
+      "aliases": [
+        "VALENCIA"
+      ],
+      "nameFrench": "Valence",
+      "nameArabic": "بلنسية",
+      "country": "Espagne",
+      "countryCode": "ES",
+      "timeZone": "Europe/Madrid",
+      "latitude": 39.4699,
+      "longitude": -0.3763,
+      "elevation": 15.0,
+      "holidayRegion": null,
+      "jumuaa": null
+    },
+    {
+      "id": "fez",
+      "aliases": [
+        "FEZ"
+      ],
+      "nameFrench": "Fès",
+      "nameArabic": "فاس",
+      "country": "Maroc",
+      "countryCode": "MA",
+      "timeZone": "Africa/Casablanca",
+      "latitude": 34.035,
+      "longitude": -5.0027,
+      "elevation": 414.0,
+      "holidayRegion": null,
+      "jumuaa": null
+    },
+    {
+      "id": "casablanca",
+      "aliases": [
+        "KASABLANKA"
+      ],
+      "nameFrench": "Casablanca",
+      "nameArabic": "الدار البيضاء",
+      "country": "Maroc",
+      "countryCode": "MA",
+      "timeZone": "Africa/Casablanca",
+      "latitude": 33.5731,
+      "longitude": -7.5898,
+      "elevation": 67.0,
+      "holidayRegion": null,
+      "jumuaa": null
+    },
+    {
+      "id": "marrakech",
+      "aliases": [
+        "MARAKES"
+      ],
+      "nameFrench": "Marrakech",
+      "nameArabic": "مراكش",
+      "country": "Maroc",
+      "countryCode": "MA",
+      "timeZone": "Africa/Casablanca",
+      "latitude": 31.6295,
+      "longitude": -7.9811,
+      "elevation": 466.0,
+      "holidayRegion": null,
+      "jumuaa": null
+    },
+    {
+      "id": "nador",
+      "aliases": [
+        "NADOR"
+      ],
+      "nameFrench": "Nador",
+      "nameArabic": "الناظور",
+      "country": "Maroc",
+      "countryCode": "MA",
+      "timeZone": "Africa/Casablanca",
+      "latitude": 35.1686,
+      "longitude": -2.9276,
+      "elevation": 19.0,
+      "holidayRegion": null,
+      "jumuaa": null
+    },
+    {
+      "id": "oujda",
+      "aliases": [
+        "OUJDA"
+      ],
+      "nameFrench": "Oujda",
+      "nameArabic": "وجدة",
+      "country": "Maroc",
+      "countryCode": "MA",
+      "timeZone": "Africa/Casablanca",
+      "latitude": 34.682,
+      "longitude": -1.9002,
+      "elevation": 470.0,
+      "holidayRegion": null,
+      "jumuaa": null
+    },
+    {
+      "id": "rabat",
+      "aliases": [
+        "RABAT"
+      ],
+      "nameFrench": "Rabat",
+      "nameArabic": "الرباط",
+      "country": "Maroc",
+      "countryCode": "MA",
+      "timeZone": "Africa/Casablanca",
+      "latitude": 33.9716,
+      "longitude": -6.8498,
+      "elevation": 54.0,
+      "holidayRegion": null,
+      "jumuaa": null
+    },
+    {
+      "id": "tanger",
+      "aliases": [
+        "TANGIER"
+      ],
+      "nameFrench": "Tanger",
+      "nameArabic": "طنجة",
+      "country": "Maroc",
+      "countryCode": "MA",
+      "timeZone": "Africa/Casablanca",
+      "latitude": 35.7595,
+      "longitude": -5.834,
+      "elevation": 15.0,
+      "holidayRegion": null,
+      "jumuaa": null
+    }
+  ]
+}
