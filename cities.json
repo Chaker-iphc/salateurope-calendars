@@ -645,6 +645,25 @@
       "elevation": 15.0,
       "holidayRegion": null,
       "jumuaa": null
+    },
+    {
+      "id": "lisbon",
+      "aliases": [
+        "LIZBON",
+        "LISBON",
+        "LISBONNE",
+        "LISBOA"
+      ],
+      "nameFrench": "Lisbonne",
+      "nameArabic": "لشبونة",
+      "country": "Portugal",
+      "countryCode": "PT",
+      "timeZone": "Europe/Lisbon",
+      "latitude": 38.7223,
+      "longitude": -9.1393,
+      "elevation": 2.0,
+      "holidayRegion": null,
+      "jumuaa": null
     }
   ]
 }
