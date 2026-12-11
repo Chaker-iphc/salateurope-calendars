@@ -664,6 +664,25 @@
       "elevation": 2.0,
       "holidayRegion": null,
       "jumuaa": null
+    },
+    {
+      "id": "cologne",
+      "nameFrench": "Cologne",
+      "nameArabic": "كولون",
+      "country": "Allemagne",
+      "countryCode": "DE",
+      "timeZone": "Europe/Berlin",
+      "aliases": [
+        "KÖLN",
+        "KOELN",
+        "KÖLLE",
+        "KÖLSCH"
+      ],
+      "holidayRegion": null,
+      "latitude": 50.9375,
+      "longitude": 6.9603,
+      "elevation": 53.0,
+      "jumuaa": null
     }
   ]
 }
