@@ -683,6 +683,57 @@
       "longitude": 6.9603,
       "elevation": 53.0,
       "jumuaa": null
+    },
+    {
+      "id": "munster",
+      "nameFrench": "Munster",
+      "nameArabic": "مونستر",
+      "country": "Allemagne",
+      "countryCode": "DE",
+      "timeZone": "Europe/Berlin",
+      "aliases": [
+        "MUNSTER",
+        "MÜNSTER"
+      ],
+      "holidayRegion": null,
+      "latitude": 51.9625,
+      "longitude": 7.6256,
+      "elevation": 60.0,
+      "jumuaa": null
+    },
+    {
+      "id": "nice",
+      "nameFrench": "Nice",
+      "nameArabic": "نيس",
+      "country": "France",
+      "countryCode": "FR",
+      "timeZone": "Europe/Paris",
+      "aliases": [
+        "NICE"
+      ],
+      "holidayRegion": null,
+      "latitude": 43.7032,
+      "longitude": 7.2661,
+      "elevation": 18.0,
+      "jumuaa": null
+    },
+    {
+      "id": "bale",
+      "nameFrench": "Bale",
+      "nameArabic": "بازل",
+      "country": "Suisse",
+      "countryCode": "CH",
+      "timeZone": "Europe/Zurich",
+      "aliases": [
+        "BALE",
+        "BÂLE",
+        "BASEL"
+      ],
+      "holidayRegion": null,
+      "latitude": 47.5581,
+      "longitude": 7.5878,
+      "elevation": 261.0,
+      "jumuaa": null
     }
   ]
 }
