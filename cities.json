@@ -676,7 +676,8 @@
         "KÖLN",
         "KOELN",
         "KÖLLE",
-        "KÖLSCH"
+        "KÖLSCH",
+        "KOLN"
       ],
       "holidayRegion": null,
       "latitude": 50.9375,
@@ -733,6 +734,160 @@
       "latitude": 47.5581,
       "longitude": 7.5878,
       "elevation": 261.0,
+      "jumuaa": null
+    },
+    {
+      "id": "zurich",
+      "nameFrench": "Zurich",
+      "nameArabic": "زيورخ",
+      "country": "Suisse",
+      "countryCode": "CH",
+      "timeZone": "Europe/Zurich",
+      "aliases": [
+        "ZURICH",
+        "ZÜRICH",
+        "ZURIH"
+      ],
+      "holidayRegion": null,
+      "latitude": 47.3769,
+      "longitude": 8.5417,
+      "elevation": 408.0,
+      "jumuaa": null
+    },
+    {
+      "id": "ankara",
+      "nameFrench": "Ankara",
+      "nameArabic": "أنقرة",
+      "country": "Turquie",
+      "countryCode": "TR",
+      "timeZone": "Europe/Istanbul",
+      "aliases": [
+        "ANKARA"
+      ],
+      "holidayRegion": null,
+      "latitude": 39.9334,
+      "longitude": 32.8597,
+      "elevation": 938.0,
+      "jumuaa": null
+    },
+    {
+      "id": "istanbul",
+      "nameFrench": "Istanbul",
+      "nameArabic": "إسطنبول",
+      "country": "Turquie",
+      "countryCode": "TR",
+      "timeZone": "Europe/Istanbul",
+      "aliases": [
+        "ISTANBUL",
+        "ÏSTANBUL",
+        "İSTANBUL"
+      ],
+      "holidayRegion": null,
+      "latitude": 41.0082,
+      "longitude": 28.9784,
+      "elevation": 40.0,
+      "jumuaa": null
+    },
+    {
+      "id": "helsinki",
+      "nameFrench": "Helsinki",
+      "nameArabic": "هلسنكي",
+      "country": "Finlande",
+      "countryCode": "FI",
+      "timeZone": "Europe/Helsinki",
+      "aliases": [
+        "HELSINKI"
+      ],
+      "holidayRegion": null,
+      "latitude": 60.1699,
+      "longitude": 24.9384,
+      "elevation": 25.0,
+      "jumuaa": null
+    },
+    {
+      "id": "copenhague",
+      "nameFrench": "Copenhague",
+      "nameArabic": "كوبنهاغن",
+      "country": "Danemark",
+      "countryCode": "DK",
+      "timeZone": "Europe/Copenhagen",
+      "aliases": [
+        "COPENHAGUE",
+        "KOPENHAGEN",
+        "COPENHAGEN",
+        "KOPENHAG"
+      ],
+      "holidayRegion": null,
+      "latitude": 55.6761,
+      "longitude": 12.5683,
+      "elevation": 10.0,
+      "jumuaa": null
+    },
+    {
+      "id": "oslo",
+      "nameFrench": "Oslo",
+      "nameArabic": "أوسلو",
+      "country": "Norvège",
+      "countryCode": "NO",
+      "timeZone": "Europe/Oslo",
+      "aliases": [
+        "OSLO"
+      ],
+      "holidayRegion": null,
+      "latitude": 59.9139,
+      "longitude": 10.7522,
+      "elevation": 12.0,
+      "jumuaa": null
+    },
+    {
+      "id": "stockholm",
+      "nameFrench": "Stockholm",
+      "nameArabic": "ستوكهولم",
+      "country": "Suède",
+      "countryCode": "SE",
+      "timeZone": "Europe/Stockholm",
+      "aliases": [
+        "STOCKHOLM"
+      ],
+      "holidayRegion": null,
+      "latitude": 59.3293,
+      "longitude": 18.0686,
+      "elevation": 15.0,
+      "jumuaa": null
+    },
+    {
+      "id": "milan",
+      "nameFrench": "Milan",
+      "nameArabic": "ميلانو",
+      "country": "Italie",
+      "countryCode": "IT",
+      "timeZone": "Europe/Rome",
+      "aliases": [
+        "MILANO",
+        "MILAN",
+        "MAILAND"
+      ],
+      "holidayRegion": null,
+      "latitude": 45.4642,
+      "longitude": 9.19,
+      "elevation": 122.0,
+      "jumuaa": null
+    },
+    {
+      "id": "rome",
+      "nameFrench": "Rome",
+      "nameArabic": "روما",
+      "country": "Italie",
+      "countryCode": "IT",
+      "timeZone": "Europe/Rome",
+      "aliases": [
+        "ROMA",
+        "ROME"
+      ],
+      "holidayRegion": null,
+      "latitude": 41.9028,
+      "longitude": 12.4964,
+      "elevation": 14.0,
       "jumuaa": null
     }
   ]
