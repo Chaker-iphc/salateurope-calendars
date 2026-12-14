@@ -889,6 +889,90 @@
       "longitude": 12.4964,
       "elevation": 14.0,
       "jumuaa": null
+    },
+    {
+      "id": "turin",
+      "nameFrench": "Turin",
+      "nameArabic": "تورينو",
+      "country": "Italie",
+      "countryCode": "IT",
+      "timeZone": "Europe/Rome",
+      "aliases": [
+        "TURIN",
+        "TORINO"
+      ],
+      "holidayRegion": null,
+      "latitude": 45.0703,
+      "longitude": 7.6869,
+      "elevation": 240.0,
+      "jumuaa": null
+    },
+    {
+      "id": "aoste",
+      "nameFrench": "Aoste",
+      "nameArabic": "أوستا",
+      "country": "Italie",
+      "countryCode": "IT",
+      "timeZone": "Europe/Rome",
+      "aliases": [
+        "AOSTE",
+        "AOSTA"
+      ],
+      "holidayRegion": null,
+      "latitude": 45.737,
+      "longitude": 7.315,
+      "elevation": 583.0,
+      "jumuaa": null
+    },
+    {
+      "id": "sion",
+      "nameFrench": "Sion",
+      "nameArabic": "سيون",
+      "country": "Suisse",
+      "countryCode": "CH",
+      "timeZone": "Europe/Zurich",
+      "aliases": [
+        "SION",
+        "SITTEN"
+      ],
+      "holidayRegion": null,
+      "latitude": 46.2331,
+      "longitude": 7.3606,
+      "elevation": 513.0,
+      "jumuaa": null
+    },
+    {
+      "id": "heidelberg",
+      "nameFrench": "Heidelberg",
+      "nameArabic": "هايدلبرغ",
+      "country": "Allemagne",
+      "countryCode": "DE",
+      "timeZone": "Europe/Berlin",
+      "aliases": [
+        "HEIDELBERG"
+      ],
+      "holidayRegion": null,
+      "latitude": 49.3988,
+      "longitude": 8.6724,
+      "elevation": 114.0,
+      "jumuaa": null
+    },
+    {
+      "id": "freiburg",
+      "nameFrench": "Fribourg-en-Brisgau",
+      "nameArabic": "فرايبورغ",
+      "country": "Allemagne",
+      "countryCode": "DE",
+      "timeZone": "Europe/Berlin",
+      "aliases": [
+        "FRIBOURG-EN-BRISGAU",
+        "FREIBURG"
+      ],
+      "holidayRegion": null,
+      "latitude": 47.999,
+      "longitude": 7.8421,
+      "elevation": 278.0,
+      "jumuaa": null
     }
   ]
 }
