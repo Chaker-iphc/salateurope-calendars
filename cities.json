@@ -973,6 +973,38 @@
       "longitude": 7.8421,
       "elevation": 278.0,
       "jumuaa": null
+    },
+    {
+      "id": "tromso",
+      "nameFrench": "Tromso",
+      "nameArabic": "ترومسو",
+      "country": "Norvège",
+      "countryCode": "NO",
+      "timeZone": "Europe/Oslo",
+      "aliases": [
+        "TROMSO"
+      ],
+      "holidayRegion": null,
+      "latitude": 69.6492,
+      "longitude": 18.9553,
+      "elevation": 10.0,
+      "jumuaa": null
+    },
+    {
+      "id": "rovaniemi",
+      "nameFrench": "Rovaniemi",
+      "nameArabic": "روفانييمي",
+      "country": "Finlande",
+      "countryCode": "FI",
+      "timeZone": "Europe/Helsinki",
+      "aliases": [
+        "ROVANIEMI"
+      ],
+      "holidayRegion": null,
+      "latitude": 66.5039,
+      "longitude": 25.7294,
+      "elevation": 88.0,
+      "jumuaa": null
     }
   ]
 }
